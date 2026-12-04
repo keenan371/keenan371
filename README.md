@@ -62,6 +62,7 @@ Where I sharpen the skills behind BHC's services. Each write-up covers the setup
 
 ### 🖥️ IT, identity & networking
 
+- **[Windows Printer Troubleshooting Lab | Blewitt Again & Associates](https://github.com/keenan371/windows-printer-troubleshooting-lab-blewitt-again-associates)** — A fictional law firm support incident covering printer drivers, Print Spooler, print queues, PowerShell, DHCP, DNS and remote troubleshooting in a Windows VM, with screenshots and documented resolutions.
 - **[Active Directory & account security](https://github.com/keenan371/Enterprise-AD-RBAC-Lab)** — Built a Windows domain, created users with PowerShell, set Group Policy and tested lockouts, resets and disabled accounts.
 - **[Azure networking & firewall testing](https://github.com/keenan371/azure-cloud-fundamentals-lab-2)** — Connected Windows and Linux VMs, watched the traffic in Wireshark and tested firewall rules.
 - **[osTicket help desk](https://github.com/keenan371/osTicket-Ticketing-System-Lab)** — Deployed a help desk and worked tickets through priority, routing, escalation and close-out.
@@ -70,6 +71,7 @@ Where I sharpen the skills behind BHC's services. Each write-up covers the setup
 
 | Project | Work documented |
 | --- | --- |
+| [Windows Printer Troubleshooting Lab](https://github.com/keenan371/windows-printer-troubleshooting-lab-blewitt-again-associates) | Windows VM printer diagnostics, PowerShell, networking, remote support and incident documentation |
 | [Local help desk agent](https://github.com/keenan371/local-help-desk-agent) | Locally run AI agent for support tickets |
 | [Local AI red team lab](https://github.com/keenan371/redrabbit-hugo-ai-red-team-lab) | Controlled attack simulations and defensive behavior |
 | [Secured RAG help desk](https://github.com/keenan371/azure-secured-rag-helpdesk) | Group-based retrieval, identity and audit logging |
