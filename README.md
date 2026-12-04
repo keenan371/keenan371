@@ -5,7 +5,7 @@ I build and secure the tech that keeps small businesses running. I handle the IT
 
 I welded for 8 years and ran my own welding business for 3. That taught me to build things that hold up under real use. Now I do the same thing with systems.
 
-[LinkedIn](https://www.linkedin.com/in/keenanmcgriff) · [BlueHippoCyber](https://www.bluehippocyber.com/) · [Project directory](#project-directory) · [Work with me](#work-with-me)
+[LinkedIn](https://www.linkedin.com/in/keenanmcgriff) · [YouTube](https://www.youtube.com/@keenanmcgriff) · [BlueHippoCyber](https://www.bluehippocyber.com/) · [Project directory](#project-directory) · [Work with me](#work-with-me)
 
 ---
 
@@ -107,4 +107,4 @@ These are the services BlueHippoCyber is growing into, and what I'm working on t
 - **MSPs & IT teams:** I take contract and overflow work in IT support, website security and automation.
 - **Employers:** I'm open to IT and security roles where hands-on systems, support and automation experience counts.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/keenanmcgriff) · [Visit BlueHippoCyber](https://www.bluehippocyber.com/)
+[Connect on LinkedIn](https://www.linkedin.com/in/keenanmcgriff) · [YouTube](https://www.youtube.com/@keenanmcgriff) · [Visit BlueHippoCyber](https://www.bluehippocyber.com/)
